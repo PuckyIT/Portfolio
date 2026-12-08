@@ -1,20 +1,21 @@
 "use client";
 
-import { Cloud, Database, Layout, Server, Sparkles, type LucideIcon } from "lucide-react";
+import { Cloud, Database, Layout, Server, Smartphone, Sparkles, type LucideIcon } from "lucide-react";
 import { skillGroups } from "../data/project";
 import { Reveal, SectionHeading, trackSpotlight } from "./motion";
 import { techIcons } from "./techIcons";
 
 const groupIcons: Record<string, LucideIcon> = {
   Frontend: Layout,
-  Backend: Server,
+  "Backend & APIs": Server,
+  Mobile: Smartphone,
   Databases: Database,
-  "AI Tools": Sparkles,
-  "DevOps & Cloud": Cloud,
+  AI: Sparkles,
+  "DevOps, Cloud & Testing": Cloud,
 };
 
-// Bento spans for the 5 groups on a 6-column grid: 3+3 / 2+2+2.
-const spans = ["md:col-span-3", "md:col-span-3", "md:col-span-2", "md:col-span-2", "md:col-span-2"];
+// Bento spans for the 6 groups on a 6-column grid: 3+3 / 2+2+2 / 6.
+const spans = ["md:col-span-3", "md:col-span-3", "md:col-span-2", "md:col-span-2", "md:col-span-2", "md:col-span-6"];
 
 export function SkillsSection() {
   return (

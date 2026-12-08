@@ -2,13 +2,14 @@
 
 import { useRef, useState } from "react";
 import { motion, useScroll, useTransform, type MotionValue } from "motion/react";
-import { ArrowUpRight, Bot, GraduationCap, Ship, Users, type LucideIcon } from "lucide-react";
+import { ArrowUpRight, Bot, GraduationCap, Send, Ship, Users, type LucideIcon } from "lucide-react";
 import { projects, type Project } from "../data/project";
 import { ProjectModal } from "./ProjectModal";
 import { SectionHeading, trackSpotlight } from "./motion";
 import { techIcons } from "./techIcons";
 
 const projectIcons: Record<string, LucideIcon> = {
+  mandalay: Send,
   gexim: Ship,
   kingwork: Users,
   spec2s: Bot,

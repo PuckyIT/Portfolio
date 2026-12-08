@@ -17,7 +17,7 @@ const geistMono = localFont({
 });
 
 const description =
-  "Le Thanh Phat — Software Engineer with 2+ years building full-stack web apps and AI-integrated systems with React, Next.js, NestJS, FastAPI and Docker.";
+  "Le Thanh Phat — Software Engineer with 2+ years building full-stack web apps, Android automation and AI-integrated systems with React, Next.js, NestJS, Fastify, FastAPI, Kotlin and Docker.";
 
 export const metadata: Metadata = {
   title: "Le Thanh Phat | Software Engineer",

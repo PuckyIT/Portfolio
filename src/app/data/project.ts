@@ -21,7 +21,7 @@ export const personalInfo = {
   name: "Le Thanh Phat",
   role: "Software Engineer",
   /** Rotating hero phrases: "I build …" */
-  builds: ["scalable web apps", "AI-powered products", "real-time systems", "multi-agent platforms"],
+  builds: ["scalable web apps", "AI-powered products", "Android automation", "real-time systems", "multi-agent platforms"],
   location: "Ho Chi Minh City, Vietnam",
   phone: "0968 295 944",
   phoneClean: "0968295944",
@@ -33,17 +33,31 @@ export const personalInfo = {
   cvUrl: "/Resume_Le_Thanh_Phat.pdf",
 };
 
-export const experience = {
-  company: "Innotech Vietnam",
-  role: "Software Engineer",
-  period: "2024 — Present",
-  highlights: [
-    "Apps across HRM, CRM, EdTech & logistics",
-    "Business requirements → production systems",
-    "PostgreSQL, MySQL & NoSQL design",
-    "AI-assisted delivery with agentic tools",
-  ],
-};
+/** Newest first; the first entry gets the highlighted timeline dot. */
+export const experiences = [
+  {
+    company: "Mandalay",
+    role: "Freelance Full-Stack & Android Engineer",
+    period: "Sep 2026 — Nov 2026",
+    highlights: [
+      "Sole developer, now in production",
+      "6 social platform APIs",
+      "Kotlin Android automation",
+      "1,100+ automated tests",
+    ],
+  },
+  {
+    company: "Innotech Vietnam",
+    role: "Software Engineer",
+    period: "Jan 2025 — Aug 2026",
+    highlights: [
+      "Apps across HRM, CRM, EdTech & logistics",
+      "Business requirements → production systems",
+      "PostgreSQL, MySQL & NoSQL design",
+      "AI-assisted delivery with agentic tools",
+    ],
+  },
+];
 
 export const education = {
   institution: "HCMC University of Transport",
@@ -52,6 +66,23 @@ export const education = {
 };
 
 export const projects: Project[] = [
+  {
+    id: "mandalay",
+    name: "Mandalay",
+    period: "2026",
+    domain: "Social Publishing",
+    summary: "Upload once, auto-publish to every social channel.",
+    tags: ["6 platform APIs", "Android automation", "Gemini AI"],
+    gradient: "from-blue-600 via-indigo-500 to-purple-400",
+    bullets: [
+      "Designed and built the whole system as sole developer: Fastify API and worker, React admin web, React PWA and a Kotlin Android app in one TypeScript monorepo, now in production use by the client's staff.",
+      "Integrated Facebook Pages, Instagram, Threads, TikTok, X and YouTube Shorts (OAuth 2.0 / PKCE), backed by a PostgreSQL job queue that never posts the same item twice.",
+      "Built a Jetpack Compose app that posts to TikTok and Zalo Video from staff phones through an Accessibility Service running versioned JSON UI scripts with ML Kit OCR.",
+      "Built the media pipeline (Cloudflare R2 multipart uploads, ffmpeg re-encoding and HDR tone-mapping) and Gemini features: captions, a voice scheduling assistant and English dubbing.",
+      "Shipped with 1,100+ Vitest tests, an OpenAPI contract and GitHub Actions CI/CD deploying via Docker Compose to staging and production.",
+    ],
+    tech: ["TypeScript", "Fastify", "PostgreSQL", "React", "PWA", "Kotlin", "Jetpack Compose", "Cloudflare R2", "ffmpeg", "Gemini API", "Docker", "GitHub Actions"],
+  },
   {
     id: "gexim",
     name: "GEXIM",
@@ -70,7 +101,7 @@ export const projects: Project[] = [
   {
     id: "kingwork",
     name: "KingWork HRM",
-    period: "2024 — Present",
+    period: "2025 — 2026",
     domain: "HR & Sales",
     summary: "One platform for HR and sales operations.",
     tags: ["Payroll", "Attendance", "Sales pipeline"],
@@ -116,31 +147,35 @@ export const projects: Project[] = [
 export const skillGroups = [
   {
     title: "Frontend",
-    skills: ["React", "Next.js", "TypeScript", "JavaScript", "Tailwind CSS", "MUI", "Ant Design"],
+    skills: ["React", "Next.js", "TypeScript", "JavaScript", "Vite", "TanStack Query", "PWA", "Tailwind CSS", "MUI", "Ant Design"],
   },
   {
-    title: "Backend",
-    skills: ["NestJS", "Node.js", "FastAPI", "REST APIs", "Socket.IO", "JWT / SSO", "Multi-tenant"],
+    title: "Backend & APIs",
+    skills: ["NestJS", "Fastify", "Node.js", "FastAPI", "REST / OpenAPI", "Socket.IO", "JWT / SSO", "OAuth 2.0", "Job queues", "Multi-tenant"],
+  },
+  {
+    title: "Mobile",
+    skills: ["Kotlin", "Jetpack Compose", "Foreground services", "Accessibility Service"],
   },
   {
     title: "Databases",
-    skills: ["PostgreSQL", "MySQL", "MongoDB", "Redis", "Qdrant", "TypeORM"],
+    skills: ["PostgreSQL", "MySQL", "MongoDB", "Redis", "Qdrant", "TypeORM", "Kysely"],
   },
   {
-    title: "AI Tools",
-    skills: ["Claude", "Kiro", "Antigravity", "Windsurf", "Prompt Engineering", "AI Code Review"],
+    title: "AI",
+    skills: ["Gemini API", "Prompt Engineering", "AI Code Review", "Claude", "Kiro", "Antigravity", "Windsurf"],
   },
   {
-    title: "DevOps & Cloud",
-    skills: ["AWS", "Docker", "Linux", "Git / GitLab", "CI/CD", "Nginx"],
+    title: "DevOps, Cloud & Testing",
+    skills: ["AWS", "Cloudflare R2", "Docker", "Linux", "Nginx", "Git / GitLab", "GitHub Actions", "ffmpeg", "Vitest", "Robolectric"],
   },
 ];
 
 /** Logos scrolling under the hero. */
 export const marqueeTech = [
-  "React", "Next.js", "TypeScript", "Node.js", "NestJS", "FastAPI", "Python", "PostgreSQL",
-  "MongoDB", "Redis", "Docker", "AWS", "Tailwind CSS", "Socket.IO", "OpenAI", "Claude",
-  "LangGraph", "Nginx", "Linux", "Git / GitLab",
+  "React", "Next.js", "TypeScript", "Node.js", "NestJS", "Fastify", "FastAPI", "Python", "PostgreSQL",
+  "MongoDB", "Redis", "Docker", "AWS", "Kotlin", "Jetpack Compose", "Tailwind CSS", "Vite", "Socket.IO",
+  "Gemini API", "OpenAI", "Claude", "LangGraph", "Cloudflare R2", "GitHub Actions", "Nginx", "Linux", "Git / GitLab",
 ];
 
 export const stats = [

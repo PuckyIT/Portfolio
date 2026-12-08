@@ -2,7 +2,7 @@
 
 import { useRef } from "react";
 import { motion, useScroll, useSpring } from "motion/react";
-import { education, experience } from "../data/project";
+import { education, experiences } from "../data/project";
 import { Reveal, SectionHeading } from "./motion";
 
 export function ExperienceSection() {
@@ -11,13 +11,13 @@ export function ExperienceSection() {
   const line = useSpring(scrollYProgress, { stiffness: 100, damping: 30 });
 
   const entries = [
-    {
-      period: experience.period,
-      title: experience.role,
-      org: experience.company,
-      chips: experience.highlights,
-      current: true,
-    },
+    ...experiences.map((x, i) => ({
+      period: x.period,
+      title: x.role,
+      org: x.company,
+      chips: x.highlights,
+      current: i === 0,
+    })),
     {
       period: education.period,
       title: education.degree,
@@ -48,7 +48,7 @@ export function ExperienceSection() {
         />
 
         {entries.map((e, i) => (
-          <li key={e.title} className="relative">
+          <li key={`${e.org}-${e.title}`} className="relative">
             <span
               className={`absolute -left-10 top-2 h-[15px] w-[15px] rounded-full border-2 sm:-left-14 ${
                 e.current ? "border-sky-300 bg-sky-400 shadow-[0_0_20px_rgb(56_189_248/0.8)]" : "border-zinc-600 bg-ink-950"
